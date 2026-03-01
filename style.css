@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.clock {
+  display: flex;
+  align-items: center;
+}
+
+.time-block {
+  perspective: 1000px;
+}
+
+.flip {
+  background: rgb(158, 205, 249);
+  color: white;
+  font-size: 120px;
+  font-weight: bold;
+  padding: 20px 40px;
+  border-radius: 10px;
+  transition: transform 0.4s ease, background 0.3s ease;
+}
+
+.flip.animate {
+  transform: rotateX(360deg);
+}
+
+.separator {
+  font-size: 120px;
+  margin: 0 20px;
+  color: rgb(158, 205, 249);
+}
+
+.ampm {
+  font-size: 40px;
+  margin-left: 20px;
+  color: rgb(158, 205, 249);
+  font-weight: bold;
+}
